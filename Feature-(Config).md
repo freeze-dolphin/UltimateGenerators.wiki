@@ -5,8 +5,6 @@
 
 配置文件位于: `${服务器根目录}/plugins/UltimateGenerators/config.properties`
 
-
-
 ## 内容
 
 | 配置项                                            | 介绍                                                         | 数据类型 | 默认值 |
@@ -20,8 +18,6 @@
 | reinforced-rainbow-glass-twinkling-delay-in-ticks | `强化彩虹玻璃` 闪烁的频率 (单位: tick)                       | int      | 40     |
 | reinforced-rainbow-glass-twinkling-randomly       | 是否开启 `强化染色玻璃` 的随机闪烁 (如果插件产生lag, 请优先考虑关闭此项) | boolean  | true   |
 | reinforced-rainbow-glass-crafting-number-on-once  | 一次能合成的 `强化染色玻璃` 个数, 增加此项来减少 `彩虹反应器` 的建造难度, 请勿设为小于 0 的数 | int      | 1      |
-
-
 
 ## 隐藏配置项
 
