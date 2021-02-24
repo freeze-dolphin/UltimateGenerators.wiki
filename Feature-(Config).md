@@ -3,7 +3,7 @@
 
 可以通过调整配置文件修改一些插件中可调的数据
 
-配置文件位于: `${服务根目录}/plugins/UltimateGenerators/config.properties`
+配置文件位于: `${服务器根目录}/plugins/UltimateGenerators/config.properties`
 
 ## 内容
 
