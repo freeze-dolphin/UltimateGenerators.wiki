@@ -30,7 +30,7 @@
 
 | 配置项                                            | 介绍                                                         | 数据类型 | 默认值 |
 | ------------------------------------------------- | ------------------------------------------------------------ | -------- | ------ |
-| enable-update-notification                        | 是否在插件启动时检查更新                                     | boolean  | true   |
+| enable-update-notification                        | 是否在插件启动时检查更新                                     | boolean  | false  |
 | update-check-timeout                              | 联网检查更新的超时时长 (单位: ms)                            | int      | 9000   |
 | show-machine-indicator                            | 是否在机器面板中显示机器信息                                 | boolean  | true   |
 | magnesium-salt-require-zinc-dust                  | 合成 `镁盐` 是否需要 `锌粉`                                  | boolean  | false  |
